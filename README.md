@@ -32,7 +32,7 @@
 
 ### DJ-C004 "Восточные сказки" в исполнении ВАЛЕНТИНА ГАФТА
 
-<img width="1672" height="1100" alt="scan-20261207_0001-1100px" src="https://github.com/user-attachments/assets/b28d65c9-f84f-4b7a-b70a-6cfc933ea8d2" />
+<img height="400" alt="scan-20261207_0001-1100px" src="https://github.com/user-attachments/assets/b28d65c9-f84f-4b7a-b70a-6cfc933ea8d2" />
 
 ("Шакал и крокодил", "Как мышке жениха искали", "Самый страшный зверь", "Зеркальный раб", "Крестьянин и плут", "Как жаба на небе побывала").
 
@@ -124,7 +124,7 @@
 
 ### DJ-C016 "Как себя вести"
 
-<img width="1692" height="1100" alt="scan-20261207_0003-1100px" src="https://github.com/user-attachments/assets/dc07b8ef-6750-4c78-adde-96aade40d5ff" />
+<img height="400" alt="scan-20261207_0003-1100px" src="https://github.com/user-attachments/assets/dc07b8ef-6750-4c78-adde-96aade40d5ff" />
 
 (Ведущие передачи в игровой и шутливой форме учат детей правилам хорошего тона. Все интермедии сопровождаются песнями).
 
@@ -148,7 +148,7 @@
 
 ### DJ-C019 "Смешные рассказы"
 
-<img width="1692" height="1100" alt="scan-20261207_0005-1100px" src="https://github.com/user-attachments/assets/4e7de590-ee73-4b4f-926b-926627ebc73d" />
+<img height="400" alt="scan-20261207_0005-1100px" src="https://github.com/user-attachments/assets/4e7de590-ee73-4b4f-926b-926627ebc73d" />
 
 (Рассказы В.Драгунского, Л.Измайлова, В.Голявкина и других известных детских писателей).
 
@@ -185,7 +185,7 @@
 
 ### DJ-C024 Астрид Линдгрен "Приключения Калле-сыщика" с участием АРМЕНА ДЖИГАРХАНЯНА
 
-<img width="1689" height="1100" alt="scan-20261207_0007-1100px" src="https://github.com/user-attachments/assets/4e138754-81fd-4582-9e2b-91d46841e32c" />
+<img height="400" alt="scan-20261207_0007-1100px" src="https://github.com/user-attachments/assets/4e138754-81fd-4582-9e2b-91d46841e32c" />
 
 (Одно из самых известных произведений знаменитой шведской писательницы Астрид Линдгрен. Ребята случайно становятся свидетелями загадочного преступления и помогают его раскрыть).
 
@@ -202,7 +202,7 @@
 
 ### DJ-C026 "Иван-коровий сын" в исполнении НИКОЛАЯ ФОМЕНКО
 
-<img width="1666" height="1100" alt="scan-20261207_0009-1100px" src="https://github.com/user-attachments/assets/6206a14c-9f79-4ea6-93ac-8bc948a2315a" />
+<img height="400" alt="scan-20261207_0009-1100px" src="https://github.com/user-attachments/assets/6206a14c-9f79-4ea6-93ac-8bc948a2315a" />
 
 (забавная стихотворная версия известной русской народной сказки. Автор - Андрей Усачев).
 
@@ -258,7 +258,7 @@
 
 ### DJ-C032 Лебединое озеро
 
-<img width="1695" height="1100" alt="scan-20261207_0011-1100px" src="https://github.com/user-attachments/assets/fae4631d-ea48-4282-9a5a-df106a194442" />
+<img height="400" alt="scan-20261207_0011-1100px" src="https://github.com/user-attachments/assets/fae4631d-ea48-4282-9a5a-df106a194442" />
 
 МУЗЫКАЛЬНАЯ СКАЗКА ПО БАЛЕТУ П.И.ЧАЙКОВСКОГО
 
@@ -315,7 +315,7 @@
 
 ### DJ-C042 "Лесная азбука" Владимира Зотова с участием АЛЕКСЕЯ БАТАЛОВА
 
-<img width="1693" height="1100" alt="scan-20261207_0013-1100px" src="https://github.com/user-attachments/assets/ae4ce771-b9fb-4bdc-9fbf-1242a3f5a4c2" />
+<img height="400" alt="scan-20261207_0013-1100px" src="https://github.com/user-attachments/assets/ae4ce771-b9fb-4bdc-9fbf-1242a3f5a4c2" />
 
 ("Косуля", "Землеройка", "Журавль", "Ястреб", "Цапля", "Жаба", "Светлячок", "Кедр", "Багульник", "Облепиха", "Гриб зонтик-пестрый", "Крапива двудомная и крапива жгучая").
 
@@ -331,7 +331,7 @@
 
 ### DJ-C044 "Классическая музыка для детей. Избранное"
 
-<img width="1680" height="1100" alt="scan-20261207_0015-1100px" src="https://github.com/user-attachments/assets/01063099-fb72-4529-827f-bba6a25d0460" />
+<img height="400" alt="scan-20261207_0015-1100px" src="https://github.com/user-attachments/assets/01063099-fb72-4529-827f-bba6a25d0460" />
 
 (Шедевры классической музыки Моцарта, Чайковского, Шуберта, Бизе, Глинки и других великих композиторов. Прекрасные, легко узнаваемые мелодии в специальной обработке для детей).
 
@@ -353,7 +353,7 @@
 
 ### DJ-C047 Поль Берна "Лошадь без головы"
 
-<img width="1696" height="1100" alt="scan-20261207_0017-1100px" src="https://github.com/user-attachments/assets/cccf447f-dae8-4b20-b39e-d922b1e27b56" />
+<img height="400" alt="scan-20261207_0017-1100px" src="https://github.com/user-attachments/assets/cccf447f-dae8-4b20-b39e-d922b1e27b56" />
 
 (Захватывающая детективная история известного французского писателя Поля Берна. Главными героями его романа стали ребята из небольшого французского городка и их любимая игрушка - деревянная лошадка).
 
@@ -421,7 +421,7 @@
 
 ### DJ-C057 "Приключения Синдбада-морехода" с участием АМАЯКА АКОПЯНА
 
-<img width="1685" height="1100" alt="scan-20261207_0019-1100px" src="https://github.com/user-attachments/assets/14629796-0f44-4103-a32e-8e0676ffb986" />
+<img height="400" alt="scan-20261207_0019-1100px" src="https://github.com/user-attachments/assets/14629796-0f44-4103-a32e-8e0676ffb986" />
 
 (Жил-был в далеком Багдаде купец по имени Синдбад, которому не раз удавалось избежать верной смерти во время своих невероятных, полных опасностей, путешествий).
 
@@ -445,7 +445,7 @@
 
 ### DJ-C060 "Развивающая музыка для малышей" 
 
-<img width="1693" height="1100" alt="scan-20261207_0021-1100px" src="https://github.com/user-attachments/assets/e12b48cb-bf1a-480a-ab12-8c07d9a9281b" />
+<img height="400" alt="scan-20261207_0021-1100px" src="https://github.com/user-attachments/assets/e12b48cb-bf1a-480a-ab12-8c07d9a9281b" />
 
 (Исследованиями доказано положительное влияние классической музыки на физическое и умственное развитие ребенка. На этой кассете музыка, которая прекрасно подходит для маленького исследователя окружающего мира).
 
@@ -464,7 +464,7 @@
 
 ### DJ-C066 Виплала
 
-<img width="1671" height="1100" alt="scan-20261207_0023-1100px" src="https://github.com/user-attachments/assets/6819bfd9-2498-4668-a2af-afff179ace85" />
+<img height="400" alt="scan-20261207_0023-1100px" src="https://github.com/user-attachments/assets/6819bfd9-2498-4668-a2af-afff179ace85" />
 
 
 
@@ -475,7 +475,7 @@
 
 ### DJ-C070 В стране гномов и троллей 
 
-<img width="1687" height="1100" alt="scan-20261207_0025-1100px" src="https://github.com/user-attachments/assets/1ef1a122-230c-48ae-83b9-18e43dbf7126" />
+<img height="400" alt="scan-20261207_0025-1100px" src="https://github.com/user-attachments/assets/1ef1a122-230c-48ae-83b9-18e43dbf7126" />
 
 
 
@@ -502,12 +502,12 @@
 
 ### DJ-C077 Детский Хит-Парад
 
-<img width="1698" height="1100" alt="scan-20261207_0027-1100px" src="https://github.com/user-attachments/assets/c2fbc136-2445-4ea2-ade2-e0e14d7c866d" />
+<img height="400" alt="scan-20261207_0027-1100px" src="https://github.com/user-attachments/assets/c2fbc136-2445-4ea2-ade2-e0e14d7c866d" />
 
 
 ### DJ-C078 Снова Виплала
 
-<img width="1688" height="1100" alt="scan-20261207_0029-1100px" src="https://github.com/user-attachments/assets/20f408f5-0390-4850-9823-aa7f67f1b443" />
+<img height="400" alt="scan-20261207_0029-1100px" src="https://github.com/user-attachments/assets/20f408f5-0390-4850-9823-aa7f67f1b443" />
 
 
 ### DJ-C079 - Снежная королева
@@ -524,18 +524,18 @@
 
 ### DJ-C080 - Русалкин гребешок
 
-<img width="1696" height="1100" alt="scan-20261207_0031-1100px" src="https://github.com/user-attachments/assets/f67190eb-4298-4219-aff3-e7be89190a62" />
+<img height="400" alt="scan-20261207_0031-1100px" src="https://github.com/user-attachments/assets/f67190eb-4298-4219-aff3-e7be89190a62" />
 
 
 ### DJ-C088 - Маленький мук и Карлик нос
 
-<img width="1693" height="1100" alt="scan-20261207_0037-1100px" src="https://github.com/user-attachments/assets/305668c8-6828-4ea6-8fab-2a845a9b5067" />
+<img height="400" alt="scan-20261207_0037-1100px" src="https://github.com/user-attachments/assets/305668c8-6828-4ea6-8fab-2a845a9b5067" />
 
 
 
 ### DJ-C095 Петя и волк
 
-<img width="1690" height="1100" alt="scan-20261207_0035-1100px" src="https://github.com/user-attachments/assets/e97d4d64-5b4a-48c9-949a-0681114865bd" />
+<img height="400" alt="scan-20261207_0035-1100px" src="https://github.com/user-attachments/assets/e97d4d64-5b4a-48c9-949a-0681114865bd" />
 
 
 
@@ -564,7 +564,7 @@
 
 ### DJ-C102 Колыбельные природы
 
-<img width="1686" height="1100" alt="scan-20261207_0039-1100px" src="https://github.com/user-attachments/assets/f8611439-521e-445c-85cc-cb604defebdb" />
+<img height="400" alt="scan-20261207_0039-1100px" src="https://github.com/user-attachments/assets/f8611439-521e-445c-85cc-cb604defebdb" />
 
 
 
