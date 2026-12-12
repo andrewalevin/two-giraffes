@@ -2,7 +2,10 @@
 
 Аудио детские сказки
 
-webpage - https://andrewalevin.github.io/two-giraffes/
+https://github.com/andrewalevin/two-giraffes/tree/main
+
+https://andrewalevin.github.io/two-giraffes/
+
 
 ## Серия "Живая сказка"
 
