@@ -1054,7 +1054,7 @@ Cторона B:
 
 
 
-### 🚗 ЕДЕТ 🚗  DJ-C056 Артур Конан Дойл "Пестрая лента"
+### DJ-C056 Артур Конан Дойл "Пестрая лента"
 
 (Самый знаменитый сыщик Шерлок Холмс вместе со своим другом и помощником доктором Ватсоном раскрывают тайну загадочной пестрой ленты).
 
@@ -1092,13 +1092,13 @@ Cторона B:
 
 
 
-### DJ-C061 Серая Шейка, Снегурочка 🍎 todo
+### DJ-C061 Серая Шейка, Снегурочка
 
 <img height="400" src="https://github.com/user-attachments/assets/a99ab46b-038b-4009-b40c-f7bc37f0e88b" />
 
 
 
-### DJ-C063 Конек-Горбунок 🍎 todo
+### DJ-C063 Конек-Горбунок
 
 <img height="400" src="https://github.com/user-attachments/assets/2eeaf73c-f0e6-4f49-b652-2dbc556f4832" />
 
@@ -1223,12 +1223,6 @@ Cторона B:
 ### DJ-C112 Аргонавты
 
 <img height="400" src="https://github.com/user-attachments/assets/94e65fd7-5c77-4b00-93fc-0989f43041a0" />
-
-
-
-### 🚗 ЕДЕТ+еще одна 🚗 DJ-C ??? - Маленький Мук и Карлик Нос ????
-
-<img height="400" src="https://github.com/user-attachments/assets/422e0e83-61f1-4910-ae87-eaca072edd07" />
 
 
 
